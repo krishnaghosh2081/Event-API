@@ -9,7 +9,7 @@ const app =express();
 
 connectDB();
 
-const port = process.env.PORT || 8080;
+const port = process.env.PORT ;
 
 // middleware
 app.use(express.json());
