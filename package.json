@@ -7,9 +7,9 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "node --watch --conditions development --env-file=src/.env src/server.ts",
     "prebuild": "rm -rf dist",
-    "build": "npx tsc && cp src/.env dist/.env",
+    "build": "npx tsc",
     "prestart": "npm run build",
-    "start": "cd dist && node --env-file=.env server.js"
+    "start": "cd dist && node server.js"
   },
   "keywords": [],
   "author": "",
